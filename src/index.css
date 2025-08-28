@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-image: url('/Imagem_do_WhatsApp_de_2025-08-14_as_07.00.32_2a567331.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+#root {
+  background: rgba(0, 0, 0, 0.85);
+  min-height: 100vh;
+}
